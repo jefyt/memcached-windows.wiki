@@ -35,8 +35,8 @@
     <td><a href="https://github.com/nono303/memcached/blob/master/cygwin/x64/memcached-tls.exe">memcached-tls.exe</a> (v1.6.3)</td>
   </tr>
   <tr>
-    <td>memcached options</td>
-    <td>None(default)</td>
+    <td>Run args</td>
+    <td>None (default)</td>
   </tr>
   <tr>
     <td>Benchmark Tool</td>
