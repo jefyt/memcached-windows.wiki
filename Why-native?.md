@@ -1,6 +1,6 @@
-## **Short Answer**: Energy efficiency
+### **Short Answer**: Energy efficiency
 
-## **Long Answer**: ...
+### **Long Answer**: ...
 
 ## Advantages of native
 1. [CPU usage](https://github.com/jefyt/memcached-windows/wiki/Why-native%3F#cpu-usage)
