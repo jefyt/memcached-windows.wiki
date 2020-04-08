@@ -36,7 +36,7 @@
   </tr>
   <tr>
     <td>Run args</td>
-    <td>None (default)</td>
+    <td>-p only for the diff ports used</td>
   </tr>
   <tr>
     <td>Benchmark Tool</td>
