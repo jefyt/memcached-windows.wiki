@@ -86,6 +86,7 @@
     <th>No Clients</th>
     <th>Test On-going</th>
     <th>CPU Time Consumed</th>
+    <th>Increase</th>
     <th>User Time</th>
     <th>System Time</th>
   </tr>
@@ -94,6 +95,7 @@
     <td>&gt; 0.50%</td>
     <td>&gt; 35%</td>
     <td>19:06.671 mins</td>
+    <td>73%</td>
     <td>459.06 secs</td>
     <td>687.61 secs</td>
   </tr>
@@ -102,6 +104,7 @@
     <td>&lt; 0.01 %</td>
     <td>&lt; 25 %</td>
     <td>11:04.328 mins</td>
+    <td></td>
     <td>107.76 secs</td>
     <td>556.67 secs</td>
   </tr>
