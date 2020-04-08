@@ -49,7 +49,7 @@
 </table>
 
 ## Test Steps
-* Run [memcached-cygwin](https://github.com/nono303/memcached/blob/master/cygwin/x64/memcached-tls.exe) and [memcached-mingw](https://bintray.com/jefty/generic/download_file?file_path=memcached-1.6.3-win64-mingw.zip) at the same time and in parallel
+* Run [memcached-cygwin](https://github.com/nono303/memcached/blob/master/cygwin/x64/memcached-tls.exe) and [memcached-mingw](https://bintray.com/jefty/generic/download_file?file_path=memcached-1.6.3-win64-mingw.zip) at the same time and in parallel (of course diff ports)
 * Run [Sysinternals Process Explorer](https://docs.microsoft.com/en-us/sysinternals/downloads/process-explorer) tool to see the RAM and CPU usage of the 2 programs while no connection yet and exit the tool.
 * Run [memtier_benchmark](https://github.com/RedisLabs/memtier_benchmark) **3x** in sequential order (**mingw->cygwin->mingw->cygwin->mingw->cygwin**). See memtier_benchmark config below:
 <table>
