@@ -3,10 +3,10 @@
 ## **Long Answer**: ...
 
 ## Advantages of native
-1. [Disk footprint](https://github.com/jefyt/memcached-windows/wiki/Why-native%3F#disk-footprint)
-2. [RAM footprint](https://github.com/jefyt/memcached-windows/wiki/Why-native%3F#ram-footprint)
-3. [CPU usage](https://github.com/jefyt/memcached-windows/wiki/Why-native%3F#cpu-usage)
-4. [Speed/Throughput/Latency](https://github.com/jefyt/memcached-windows/wiki/Why-native%3F#speedthroughputlatency-average)
+1. [CPU usage](https://github.com/jefyt/memcached-windows/wiki/Why-native%3F#cpu-usage)
+2. [Speed/Throughput/Latency](https://github.com/jefyt/memcached-windows/wiki/Why-native%3F#speedthroughputlatency-average)
+3. [RAM footprint](https://github.com/jefyt/memcached-windows/wiki/Why-native%3F#ram-footprint) (Won't matter much)
+4. [Disk footprint](https://github.com/jefyt/memcached-windows/wiki/Why-native%3F#disk-footprint) (Won't matter much)
 
 ## Test Environment
 <table>
@@ -79,62 +79,15 @@
 * Run [Sysinternals Process Explorer](https://docs.microsoft.com/en-us/sysinternals/downloads/process-explorer) tool once to see the CPU usage while [memcached-cygwin](https://github.com/nono303/memcached/blob/master/cygwin/x64/memcached-tls.exe)'s benchmark is on-going and exit the tool.
 * Run [Sysinternals Process Explorer](https://docs.microsoft.com/en-us/sysinternals/downloads/process-explorer) tool to see the RAM and CPU usage of the 2 programs after benchmark is done and exit the tool.
 
-### Disk footprint
-<table>
-  <tr>
-    <th></th>
-    <th>Total Size</th>
-    <th>Remarks</th>
-    <th>Increase</th>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/nono303/memcached/blob/master/cygwin/x64/memcached-tls.exe">memcached-cygwin</a></td>
-    <td>7.09MB</td>
-    <td>memcached-tls.exe + DLLs</td>
-    <td><span style="font-weight:bold">512%</span></td>
-  </tr>
-  <tr>
-    <td><a href="https://bintray.com/jefty/generic/download_file?file_path=memcached-1.6.3-win64-mingw.zip">memcached-mingw</a></td>
-    <td>1.97MB</td>
-    <td>memcached.exe only</td>
-    <td></td>
-  </tr>
-</table>
-
-### RAM footprint
-<table>
-  <tr>
-    <th></th>
-    <th>Private Bytes Before Test</th>
-    <th>Private Bytes After Test</th>
-    <th>Threads Before Test</th>
-    <th>Threads After Test</th>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/nono303/memcached/blob/master/cygwin/x64/memcached-tls.exe">memcached-cygwin</a></td>
-    <td>8.32MB</td>
-    <td>81.43MB</td>
-    <td>18</td>
-    <td>20</td>
-  </tr>
-  <tr>
-    <td><a href="https://bintray.com/jefty/generic/download_file?file_path=memcached-1.6.3-win64-mingw.zip">memcached-mingw</a></td>
-    <td>2.67MB</td>
-    <td>73.59MB</td>
-    <td>10 (Same upstream)</td>
-    <td>10</td>
-  </tr>
-</table>
-
 ### CPU usage
 <table>
   <tr>
     <th></th>
     <th>No Clients</th>
     <th>Test On-going</th>
-    <th>CPU Time After Test</th>
-    <th>rusage_user After Test</th>
-    <th>rusage_system After Test</th>
+    <th>CPU Time Consumed</th>
+    <th>User Time</th>
+    <th>System Time</th>
   </tr>
   <tr>
     <td><a href="https://github.com/nono303/memcached/blob/master/cygwin/x64/memcached-tls.exe">memcached-cygwin</a></td>
@@ -191,3 +144,46 @@
   </tr>
 </table>
 
+### RAM footprint
+<table>
+  <tr>
+    <th></th>
+    <th>Private Bytes Before Test</th>
+    <th>Private Bytes After Test</th>
+    <th>Threads Before Test</th>
+    <th>Threads After Test</th>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/nono303/memcached/blob/master/cygwin/x64/memcached-tls.exe">memcached-cygwin</a></td>
+    <td>8.32MB</td>
+    <td>81.43MB</td>
+    <td>18</td>
+    <td>20</td>
+  </tr>
+  <tr>
+    <td><a href="https://bintray.com/jefty/generic/download_file?file_path=memcached-1.6.3-win64-mingw.zip">memcached-mingw</a></td>
+    <td>2.67MB</td>
+    <td>73.59MB</td>
+    <td>10 (Same upstream)</td>
+    <td>10</td>
+  </tr>
+</table>
+
+### Disk footprint
+<table>
+  <tr>
+    <th></th>
+    <th>Total Size</th>
+    <th>Remarks</th>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/nono303/memcached/blob/master/cygwin/x64/memcached-tls.exe">memcached-cygwin</a></td>
+    <td>7.09MB</td>
+    <td>memcached-tls.exe + DLLs</td>
+  </tr>
+  <tr>
+    <td><a href="https://bintray.com/jefty/generic/download_file?file_path=memcached-1.6.3-win64-mingw.zip">memcached-mingw</a></td>
+    <td>1.97MB</td>
+    <td>memcached.exe only</td>
+  </tr>
+</table>
