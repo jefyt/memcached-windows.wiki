@@ -3,10 +3,10 @@
 ## **Long Answer**: See below...
 
 ## Advantages of native
-1. Disk footprint
-2. RAM footprint
-3. CPU usage
-4. Speed/Throughput/Latency
+1. [Disk footprint](https://github.com/jefyt/memcached-windows/wiki/Why-native%3F#disk-footprint)
+2. [RAM footprint](https://github.com/jefyt/memcached-windows/wiki/Why-native%3F#ram-footprint)
+3. [CPU usage](https://github.com/jefyt/memcached-windows/wiki/Why-native%3F#cpu-usage)
+4. [Speed/Throughput/Latency](https://github.com/jefyt/memcached-windows/wiki/Why-native%3F#speedthroughputlatency-average)
 
 ## Test Environment
 <table>
