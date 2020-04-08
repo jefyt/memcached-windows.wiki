@@ -1,6 +1,6 @@
 ## **Short Answer**: Energy efficiency
 
-## **Long Answer**: See below...
+## **Long Answer**: ...
 
 ## Advantages of native
 1. [Disk footprint](https://github.com/jefyt/memcached-windows/wiki/Why-native%3F#disk-footprint)
