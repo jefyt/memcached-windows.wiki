@@ -1,0 +1,193 @@
+## **Short Answer**: Energy efficiency
+
+## **Long Answer**: See below...
+
+## Advantages of native
+1. Disk footprint
+2. RAM footprint
+3. CPU usage
+4. Speed/Throughput/Latency
+
+## Test Environment
+<table>
+  <tr>
+    <th>Config</th>
+    <th>Description</th>
+  </tr>
+  <tr>
+    <td>Server Machine</td>
+    <td>Windows 10 Laptop</td>
+  </tr>
+  <tr>
+    <td>Client Machine</td>
+    <td>VirtualBox with Ubuntu 19.10</td>
+  </tr>
+  <tr>
+    <td>Native memcached</td>
+    <td><a href="https://bintray.com/jefty/generic/download_file?file_path=memcached-1.6.3-win64-mingw.zip">memcached-1.6.3-win64-mingw.zip</a></td>
+  </tr>
+  <tr>
+    <td>Cygwin memcached</td>
+    <td><a href="https://github.com/nono303/memcached/blob/master/cygwin/x64/memcached-tls.exe">memcached-tls.exe</a> (v1.6.3)</td>
+  </tr>
+  <tr>
+    <td>Benchmark Tool</td>
+    <td><a href="https://github.com/RedisLabs/memtier_benchmark">memtier_benchmark</a></td>
+  </tr>
+  <tr>
+    <td>Test Duration</td>
+    <td>1580 secs (~26 mins)</td>
+  </tr>
+</table>
+
+## Test Steps
+* Run [memcached-cygwin](https://github.com/nono303/memcached/blob/master/cygwin/x64/memcached-tls.exe) and [memcached-mingw](https://bintray.com/jefty/generic/download_file?file_path=memcached-1.6.3-win64-mingw.zip) at the same time and in parallel
+* Run [Sysinternals Process Explorer](https://docs.microsoft.com/en-us/sysinternals/downloads/process-explorer) tool to see the RAM and CPU usage of the 2 programs while no connection yet and exit the tool.
+* Run [memtier_benchmark](https://github.com/RedisLabs/memtier_benchmark) **3x** in sequential order (**mingw->cygwin->mingw->cygwin->mingw->cygwin**). See memtier_benchmark config below:
+<table>
+  <tr>
+    <th>Config</th>
+    <th>Value</th>
+  </tr>
+  <tr>
+    <td>memtier_benchmark loop</td>
+    <td><span style="font-weight:bold">3x</span></td>
+  </tr>
+  <tr>
+    <td>--protocol</td>
+    <td>memcache_text</td>
+  </tr>
+  <tr>
+    <td>--run-count</td>
+    <td>3</td>
+  </tr>
+  <tr>
+    <td>--clients</td>
+    <td>100</td>
+  </tr>
+  <tr>
+    <td>--threads</td>
+    <td>10</td>
+  </tr>
+  <tr>
+    <td>--requests</td>
+    <td>1000</td>
+  </tr>
+</table>
+
+* Run [Sysinternals Process Explorer](https://docs.microsoft.com/en-us/sysinternals/downloads/process-explorer) tool once to see the CPU usage while [memcached-mingw](https://bintray.com/jefty/generic/download_file?file_path=memcached-1.6.3-win64-mingw.zip)'s benchmark is on-going and exit the tool.
+* Run [Sysinternals Process Explorer](https://docs.microsoft.com/en-us/sysinternals/downloads/process-explorer) tool once to see the CPU usage while [memcached-cygwin](https://github.com/nono303/memcached/blob/master/cygwin/x64/memcached-tls.exe)'s benchmark is on-going and exit the tool.
+* Run [Sysinternals Process Explorer](https://docs.microsoft.com/en-us/sysinternals/downloads/process-explorer) tool to see the RAM and CPU usage of the 2 programs after benchmark is done and exit the tool.
+
+### Disk footprint
+<table>
+  <tr>
+    <th></th>
+    <th>Total Size</th>
+    <th>Remarks</th>
+    <th>Increase</th>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/nono303/memcached/blob/master/cygwin/x64/memcached-tls.exe">memcached-cygwin</a></td>
+    <td>7.09MB</td>
+    <td>memcached-tls.exe + DLLs</td>
+    <td><span style="font-weight:bold">512%</span></td>
+  </tr>
+  <tr>
+    <td><a href="https://bintray.com/jefty/generic/download_file?file_path=memcached-1.6.3-win64-mingw.zip">memcached-mingw</a></td>
+    <td>1.97MB</td>
+    <td>memcached.exe only</td>
+    <td></td>
+  </tr>
+</table>
+
+### RAM footprint
+<table>
+  <tr>
+    <th></th>
+    <th>Private Bytes Before Test</th>
+    <th>Private Bytes After Test</th>
+    <th>Threads Before Test</th>
+    <th>Threads After Test</th>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/nono303/memcached/blob/master/cygwin/x64/memcached-tls.exe">memcached-cygwin</a></td>
+    <td>8.32MB</td>
+    <td>81.43MB</td>
+    <td>18</td>
+    <td>20</td>
+  </tr>
+  <tr>
+    <td><a href="https://bintray.com/jefty/generic/download_file?file_path=memcached-1.6.3-win64-mingw.zip">memcached-mingw</a></td>
+    <td>2.67MB</td>
+    <td>73.59MB</td>
+    <td>10 (Same upstream)</td>
+    <td>10</td>
+  </tr>
+</table>
+
+### CPU usage
+<table>
+  <tr>
+    <th></th>
+    <th>No Clients</th>
+    <th>Test On-going</th>
+    <th>CPU Time After Test</th>
+    <th>rusage_user After Test</th>
+    <th>rusage_system After Test</th>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/nono303/memcached/blob/master/cygwin/x64/memcached-tls.exe">memcached-cygwin</a></td>
+    <td>&gt; 0.50%</td>
+    <td>&gt; 35%</td>
+    <td>19:06.671 mins</td>
+    <td>459.06 secs</td>
+    <td>687.61 secs</td>
+  </tr>
+  <tr>
+    <td><a href="https://bintray.com/jefty/generic/download_file?file_path=memcached-1.6.3-win64-mingw.zip">memcached-mingw</a></td>
+    <td>&lt; 0.01 %</td>
+    <td>&lt; 25 %</td>
+    <td>11:04.328 mins</td>
+    <td>107.76 secs</td>
+    <td>556.67 secs</td>
+  </tr>
+</table>
+
+### Speed/Throughput/Latency (Average)
+<table>
+  <tr>
+    <th></th>
+    <th>Sets Ops/sec</th>
+    <th>Increase</th>
+    <th>Gets Ops/sec</th>
+    <th>Increase</th>
+    <th>Sets Latency</th>
+    <th>Increase</th>
+    <th>Gets Latency</th>
+    <th>Increase</th>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/nono303/memcached/blob/master/cygwin/x64/memcached-tls.exe">memcached-cygwin</a></td>
+    <td>1296.85</td>
+    <td>7.66%</td>
+    <td>12954.27</td>
+    <td>7.65%</td>
+    <td>82.29</td>
+    <td>18.53%</td>
+    <td>77.91</td>
+    <td>12.56%</td>
+  </tr>
+  <tr>
+    <td><a href="https://bintray.com/jefty/generic/download_file?file_path=memcached-1.6.3-win64-mingw.zip">memcached-mingw</a></td>
+    <td>1408.26</td>
+    <td></td>
+    <td>14067.15</td>
+    <td></td>
+    <td>69.42</td>
+    <td></td>
+    <td>69.22</td>
+    <td></td>
+  </tr>
+</table>
+
