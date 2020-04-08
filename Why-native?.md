@@ -2,7 +2,7 @@
 
 ### **Long Answer**: ...
 
-## Advantages of native
+## Advantages of native (Based on testing)
 1. [CPU usage](https://github.com/jefyt/memcached-windows/wiki/Why-native%3F#cpu-usage)
 2. [Speed/Throughput/Latency](https://github.com/jefyt/memcached-windows/wiki/Why-native%3F#speedthroughputlatency-average)
 3. [RAM footprint](https://github.com/jefyt/memcached-windows/wiki/Why-native%3F#ram-footprint) (Won't matter much)
@@ -23,12 +23,20 @@
     <td>VirtualBox with Ubuntu 19.10</td>
   </tr>
   <tr>
+    <td>Network Connection</td>
+    <td>VirtualBox Host-only</td>
+  </tr>
+  <tr>
     <td>Native memcached</td>
     <td><a href="https://bintray.com/jefty/generic/download_file?file_path=memcached-1.6.3-win64-mingw.zip">memcached-1.6.3-win64-mingw.zip</a></td>
   </tr>
   <tr>
     <td>Cygwin memcached</td>
     <td><a href="https://github.com/nono303/memcached/blob/master/cygwin/x64/memcached-tls.exe">memcached-tls.exe</a> (v1.6.3)</td>
+  </tr>
+  <tr>
+    <td>memcached options</td>
+    <td>None(default)</td>
   </tr>
   <tr>
     <td>Benchmark Tool</td>
@@ -46,12 +54,8 @@
 * Run [memtier_benchmark](https://github.com/RedisLabs/memtier_benchmark) **3x** in sequential order (**mingw->cygwin->mingw->cygwin->mingw->cygwin**). See memtier_benchmark config below:
 <table>
   <tr>
-    <th>Config</th>
+    <th>Options</th>
     <th>Value</th>
-  </tr>
-  <tr>
-    <td>memtier_benchmark loop</td>
-    <td><span style="font-weight:bold">3x</span></td>
   </tr>
   <tr>
     <td>--protocol</td>
@@ -72,6 +76,14 @@
   <tr>
     <td>--requests</td>
     <td>1000</td>
+  </tr>
+  <tr>
+    <td>--randomize</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>--random-data</td>
+    <td></td>
   </tr>
 </table>
 
