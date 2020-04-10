@@ -3,3 +3,5 @@
 [How to build?](https://github.com/jefyt/memcached-windows/wiki/How-to-build%3F)
 
 [How to test?](https://github.com/jefyt/memcached-windows/wiki/How-to-test%3F)
+
+[Third-party OSS](https://github.com/jefyt/memcached-windows/wiki/Third-party-OSS)
