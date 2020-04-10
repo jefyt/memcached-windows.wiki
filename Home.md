@@ -1,3 +1,5 @@
 [Why native?](https://github.com/jefyt/memcached-windows/wiki/Why-native%3F)
 
 [How to build?](https://github.com/jefyt/memcached-windows/wiki/How-to-build%3F)
+
+[How to test?](https://github.com/jefyt/memcached-windows/wiki/How-to-test%3F)
