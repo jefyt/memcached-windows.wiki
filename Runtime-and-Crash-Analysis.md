@@ -1,8 +1,10 @@
 ## via GDB (better with an IDE)
-* [Code::Blocks](http://www.codeblocks.org) is officially supported.
+* [Code::Blocks](http://www.codeblocks.org) is officially supported. See below for the sample debugged memcached after crash:
+![CodeBlocks Crash Analysis](https://lh3.googleusercontent.com/SXAyNcx8j7RGPH8DEw9vMRPmJdfFjSfOqu6FyRZIKBM8gLctbh2WmqJcr7jlUd1qz00CR5d68V1Zo8Y2xZJp2NJ0jkriFHLNAy0jNeqtOw1PxGDzVZ6Co_xGwBoE9INaL_a-iKbh1HkxtCYxMsT6qLjh-dKGe3Z5eWxNTapRccjhYhJ56_0tSZftqDkJ0tCHKokG9fbA9qtgp8RtDA7dkiCzHrmekO55CFfUnJMK-SPqCleRe7GpJwbMzQH-z48SzvAJOxn0L_P7N0UJBNq5bNetg774cV65Uytg4-cRbgwgl_W67B-tqsmKi_eq31fj4AYqxNAbcs9QhK2tzcLImjbeNEiDr52Bt5sKyDRL0R8QOwSmtGJdnZmX_UMLrZbOsq3B6tqJMv62cHJRBRGr8ekO1exNy_IgWd7aUO2TpUAPbzgc9DbaVMThqrefUmggDVUPSs-rxmMWMA7S8ZjdC8GnQmbx-xugQMk5tpZ3LWFwh5t4HymiqhYVulQAQNa43cbW-xwvKyr_vbmCbuEcs4zj2EMUL_VvXDsuiij0UZnv-sA5a91JdO04_zoAEJLJ1e8X1REuRLYT1-Kkgn99YSUR36vlD5OVGBqb9c5RPakxvxX_meKAua7HdwBfXBHb0n3xNyavV_B_X3Mxr0nbW4QtYiben_hH9C-GZ5V-5MNs8M6N09M1BCP2fzs=w1226-h653-no)
 
 ## via Dr. Mingw (no need to convert the exe with debug info)
-* See [Dr. Mingw](https://github.com/jrfonseca/drmingw) for details.
+* See [Dr. Mingw](https://github.com/jrfonseca/drmingw) for details. See below for the sample debugged memcached after crash:
+![Dr MinGW Crash Analysis](https://lh3.googleusercontent.com/Qgp3n6Zc-QMkgb2WVWzp0SK0LRkmzIcEaEdxHgzYt9BK5BT0Qc9NQyL5Kf3_aEN8bnzTOf7SihU-G8qPZbgQKvS89CcoYDKQ5DKA0AQccIuLTPfvGEWweN86afquoCZwbf0BiUtHguWwqBf55xdBOD6I6TxP0PC2BNx6WARt6uibZHbMw_vf34moLcTOKbHbHxD3zWSPHIYCgxx8BgAHLaMC86YIOFALKssr2JknoDlPZ2yYCRe8Jg78uGkYoPkxOZQ9Nbtd0jfwnaHdrSPcm51rJWul9r42Zpq0zC7i2YPr4kkbcoqmY-o8eyB6L7K2R59H36rLhHeFUkvZWMVUVODIiqkzF3alaCr4SHMUzC00QEmor8qUv2BMrbi_Tn1-ZRhh_o0TYqEA52me0dt9gxRnBF0nHwGq-PnjxEeOpO3jJlW8K38PF9IxPfZpuuHVu0mhuFwEGkLSuq2o_cuVgoKLF3SMfqIIjPGWSYsxy-bIIS2gsN0GYerknWdBiRSMfXCLRUADp4jzokllJMB5bzd_oVqVLnaaZoZQunrT4djldkkJmInkTrv0Vqmu1ZxfMgUNF5gTdwzfgky8lqqnEnPTdcSj2pyJS9uuVmYZFEwN8HJpGhKe4vwgh81vU7HckH7Mxl_bbZaLq_mMxmLo-6lio5VDPFwN0IewK_jqhMyyi3NDjcu_jKWx154=w1226-h653-no)
 
 ## via Windows PDB (more powerful but need to convert the exe with GDB info to PDB format first)
 * Build/Download memcached debug binaries
