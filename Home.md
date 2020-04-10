@@ -7,3 +7,5 @@
 [Third-party OSS](https://github.com/jefyt/memcached-windows/wiki/Third-party-OSS)
 
 [Implementation Notes for Devs](https://github.com/jefyt/memcached-windows/wiki/Implementation-Notes-for-Devs)
+
+[Debugging Notes for Devs](https://github.com/jefyt/memcached-windows/wiki/Debugging-Notes-for-Devs)
