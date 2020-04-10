@@ -9,7 +9,8 @@
 * Convert the exe with GDB debug info to PDB using the [cv2pdb](https://github.com/rainers/cv2pdb) tool. **NOTE**: By default it will overwrite the source exe.
 
 ### Crash Analysis
-* Enable Windows crash dump and use the generated PDB for symbol. See [Collecting User-Mode Dumps](https://docs.microsoft.com/en-us/windows/win32/wer/collecting-user-mode-dumps) and [WinDbg](https://www.microsoft.com/en-us/p/windbg-preview/9pgjgd53tn86?rtc=1&activetab=pivot:overviewtab).
+* Enable Windows crash dump and use the generated PDB for symbol. See [Collecting User-Mode Dumps](https://docs.microsoft.com/en-us/windows/win32/wer/collecting-user-mode-dumps) for the instruction and [Microsoft WinDbg](https://www.microsoft.com/en-us/p/windbg-preview/9pgjgd53tn86?rtc=1&activetab=pivot:overviewtab) tool for the free lightweight Visual Studio alternative. See below for the sample debugged memcached after crash:
+![WinDbg](https://lh3.googleusercontent.com/bJbQ7yOEX-TlZnmUlfHw6107i0UXTB68-XebCMhNeuYh_d_SD1nkIxO07XcCazgRNkOJZr7wnW6oqkbFfP7LMXT3J2OFo_mn1f2o8EuMDIpu-HDCWEq3Fe62RgooP_Z29RvFll4qwHO7IWhY7Z0vWqkveiQcDxMhgk1MfouecvJSQiZGwy8bR3vzifycHimL9MNy2gofyXjyXCviL1dWamA7fD6fFTuc-DVuRRZfTjAOeGbd09zpaxqPAr0b6Wr9PKW8pWdp_4aZWizmwpiRNZslj9R8R-k2oh-z6IBEJ1r83dbABFq5iPU8S3Cy3SOxE8WP0wENMlJ7X7N8l05QBTcWxYLQcqTR7yykHsxLOakM-vsBuh1ExUxhf-QsVGUqqsvwXW9DySsLI0IUa5zai_vqi0pVxWbXtODZ_q-_EDYob50qUsJKRobBIvYs67sN2KsEF3DHSzVgDTbSdsjRamt1ZCQl8QY-zCZuagipbVAcMGtC_JlbfO2JVvOnBayCpQQiBlUxaseVBjLemTFdBbsl3M0fzbOR40v70PlR7dXaIEjpCyy3eO_H35X3pRgct79op1NUIHmWrY3PfMbqpK1bphtd6Zil2N02trEZ6sE8nwUMYjsBYnB_8-TZ51ju1VAV3QBobqCmUNlzamxDE2wTV_IK4G7InI0YUVts4-1zLG-qzMG9fQrM3Cg=w1226-h653-no)
 
 ### Runtime Analysis
 * Microsoft's [Process Explorer](https://docs.microsoft.com/en-us/sysinternals/downloads/process-explorer) and [Process Monitor](https://docs.microsoft.com/en-us/sysinternals/downloads/procmon) can be used. See below for the sample debugged memcached:
