@@ -9,3 +9,5 @@
 [Implementation Notes for Devs](https://github.com/jefyt/memcached-windows/wiki/Implementation-Notes-for-Devs)
 
 [Debugging Notes for Devs](https://github.com/jefyt/memcached-windows/wiki/Debugging-Notes-for-Devs)
+
+[Runtime and Crash Analysis](https://github.com/jefyt/memcached-windows/wiki/Runtime-and-Crash-Analysis)
