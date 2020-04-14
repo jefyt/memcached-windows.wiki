@@ -10,3 +10,7 @@
 * Since no __*fork*__ in Windows, **-d/daemon** is implemented as running the same command line in background and **MEMCACHE_DAEMON_ENV** is set so that child/background/daemon process won't repeat the sequence. Main memcached process exits immediately after processing the **-d** option. User can use Windows' service manager as alternative.
 * Most importanly, **socket fds** **CAN'T** be directly used as **conns index** in Windows! Socket fd value can even start beyond **1000**! __*conn_list*__ handles this.
 * If needs more details regarding Windows-specific changes/implementation, **mingw/src/*** files have header comments for reference.
+
+## Memory Limits for Applications on Windows*
+
+https://software.intel.com/en-us/articles/memory-limits-applications-windows/
