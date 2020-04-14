@@ -13,4 +13,20 @@
 
 ## Memory Limits for Applications on Windows
 
-https://software.intel.com/en-us/articles/memory-limits-applications-windows/
+### 32-bit
+
+* Static data - 2GB
+* Dynamic data - 2GB
+* Stack data - 1GB (the stack size is set by the linker, the default is 1MB.  This can be increased using the Linker property System > Stack Reserve Size)
+
+* Note that on 32-bit Windows, the sum of all types of data must be 2GB or less.  The practical limit is about 1.75GB due to space used by Windows itself
+
+### 64-bit
+
+* Static data - 2GB
+* Dynamic data - 8TB
+* Stack data - 1GB (the stack size is set by the linker, the default is 1MB.  This can be increased using the Linker property System > Stack Reserve Size)
+
+* Note that the limit on static and stack data is the same in both 32-bit and 64-bit variants.  This is due to the format of the Windows Portable Executable (PE) file type, which is used to describe EXEs and DLLs as laid out by the linker. It has 32-bit fields for image section offsets and lengths and was not extended for 64-bit variants of Windows. As on 32-bit Windows, static data and stack share the same first 2GB of address space.
+
+Ref: https://software.intel.com/en-us/articles/memory-limits-applications-windows/
