@@ -11,6 +11,6 @@
 * Most importanly, **socket fds** **CAN'T** be directly used as **conns index** in Windows! Socket fd value can even start beyond **1000**! __*conn_list*__ handles this.
 * If needs more details regarding Windows-specific changes/implementation, **mingw/src/*** files have header comments for reference.
 
-## Memory Limits for Applications on Windows*
+## Memory Limits for Applications on Windows
 
 https://software.intel.com/en-us/articles/memory-limits-applications-windows/
