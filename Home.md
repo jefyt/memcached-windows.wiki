@@ -11,3 +11,5 @@
 [Debugging Notes for Devs](https://github.com/jefyt/memcached-windows/wiki/Debugging-Notes-for-Devs)
 
 [Runtime and Crash Analysis](https://github.com/jefyt/memcached-windows/wiki/Runtime-and-Crash-Analysis)
+
+[Unix Socket vs TCP Localhost Benchmark](https://github.com/jefyt/memcached-windows/wiki/Unix-Socket-vs-TCP-Localhost-Benchmark)
