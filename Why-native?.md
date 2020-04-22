@@ -125,42 +125,10 @@
   </tr>
 </table>
 
-### Speed/Throughput/Latency (Average)
-<table>
-  <tr>
-    <th></th>
-    <th>Sets Ops/sec</th>
-    <th>Increase</th>
-    <th>Gets Ops/sec</th>
-    <th>Increase</th>
-    <th>Sets Latency</th>
-    <th>Increase</th>
-    <th>Gets Latency</th>
-    <th>Increase</th>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/nono303/memcached/blob/master/cygwin/x64/memcached-tls.exe">memcached-cygwin</a></td>
-    <td>1296.85</td>
-    <td>7.66%</td>
-    <td>12954.27</td>
-    <td>7.65%</td>
-    <td>82.29</td>
-    <td>18.53%</td>
-    <td>77.91</td>
-    <td>12.56%</td>
-  </tr>
-  <tr>
-    <td><a href="https://bintray.com/jefty/generic/download_file?file_path=memcached-1.6.3-win64-mingw.zip">memcached-mingw</a></td>
-    <td>1408.26</td>
-    <td></td>
-    <td>14067.15</td>
-    <td></td>
-    <td>69.42</td>
-    <td></td>
-    <td>69.22</td>
-    <td></td>
-  </tr>
-</table>
+### Speed/Throughput/Latency (Average 5 Runs)
+![Windows Server 2019](https://jef.yt/memcached/files/winserver2019_benchmark.png)
+
+Details: [winserver_2019_mingw_vs_cygwin.xlsx](https://drive.google.com/file/d/1YSEhrv2J3jfdRgE3_BJC7r1xSK3iFcKD/view?usp=sharing)
 
 ### RAM footprint
 <table>
