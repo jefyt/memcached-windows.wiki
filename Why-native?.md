@@ -126,9 +126,9 @@
 </table>
 
 ### Speed/Throughput/Latency (Average 5 Runs)
-![Windows Server 2019](https://jef.yt/memcached/files/winserver2019_benchmark.png)
+![Windows Server 2019](https://jef.yt/memcached/files/windows_server_2019.png)
 
-Details: [winserver_2019_mingw_vs_cygwin.xlsx](https://drive.google.com/file/d/1YSEhrv2J3jfdRgE3_BJC7r1xSK3iFcKD/view?usp=sharing)
+Details: [winserver_2019_2020-04-23.xlsx](https://drive.google.com/file/d/1BCe-YqNN4yGcdwz6mcF5wAYdTL2bFjZd/view?usp=sharing) or https://github.com/jefyt/memcached-windows/actions/runs/85659023
 
 ### RAM footprint
 <table>
