@@ -12,3 +12,4 @@
 ## External Tests
 * [mc-crusher](https://github.com/memcached/mc-crusher)
 * [libMemcached](https://libmemcached.org/libMemcached.html)'s **memcslap**.
+* [memtier_benchmark-windows](https://github.com/jefyt/memtier_benchmark-windows)
